@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+
+# Logs
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
